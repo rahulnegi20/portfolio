@@ -1,0 +1,230 @@
+{
+  "profile": {
+    "name": "Rahul Negi",
+    "role": "Senior Software Engineer",
+    "location": "Gurugram, India",
+    "email": "negirahul2021@gmail.com",
+    "cv": "/portfolio/Rahul-Negi-CV.pdf",
+    "social": [
+      { "label": "GitHub", "href": "https://github.com/rahulnegi20" },
+      { "label": "LinkedIn", "href": "https://www.linkedin.com/in/rahulnegi20" },
+      { "label": "Medium", "href": "https://rahulnegi20.medium.com/" },
+      { "label": "Instagram", "href": "https://www.instagram.com/rahulnegiwhooo/" }
+    ]
+  },
+
+  "nav": [
+    { "id": "about", "label": "About" },
+    { "id": "experience", "label": "Experience" },
+    { "id": "projects", "label": "Projects" },
+    { "id": "writing", "label": "Writing" },
+    { "id": "contact", "label": "Contact" }
+  ],
+
+  "hero": {
+    "kicker": "$ whoami",
+    "headline": "Hey, I'm Rahul — backend engineer, agentic AI, systems at scale.",
+    "roleLine": "Senior Software Engineer, Delhivery.",
+    "lede": "Five years in Django, FastAPI, Postgres, MongoDB — shipping everything from ML model APIs to the diagnostic agent that cut debugging time by 75%.",
+    "resumeLabel": "Download résumé"
+  },
+
+  "about": {
+    "paragraphs": [
+      "I work on the layer between a trained model or an automated workflow and the people who depend on it. At Delhivery that means a multi-agent diagnostic tool built on LangGraph that traces logs and finds root causes for the support team — the kind of thing that used to take an hour and now takes fifteen minutes.",
+      "Before that, at PlanetCast and FlixStock, it was Django and FastAPI services at scale: Kafka and SQS behind high-traffic APIs, Postgres and MongoDB doing the heavy lifting, and enough async and multithreading work to habitually ask where the next bottleneck is. Outside of that I mentor on OWASP BLT, and away from a keyboard it's FPS games, films, and a steady stack of self-help books."
+    ]
+  },
+
+  "skillGroups": [
+    { "label": "Languages", "items": ["Python", "JavaScript", "Go"] },
+    { "label": "Backend", "items": ["Django", "FastAPI", "Flask", "DRF"] },
+    {
+      "label": "AI / Agentic",
+      "items": ["LangGraph", "LangChain", "OpenAI API", "RAG", "pgvector"]
+    },
+    { "label": "Data & messaging", "items": ["Kafka", "SQS", "Redis", "Memcached"] },
+    {
+      "label": "Storage",
+      "items": ["PostgreSQL", "MongoDB", "MySQL", "Elasticsearch"]
+    },
+    { "label": "Cloud", "items": ["AWS", "GCP", "Docker"] }
+  ],
+
+  "experience": [
+    {
+      "company": "Delhivery",
+      "role": "Senior Software Engineer",
+      "period": "Oct 2025 — Present",
+      "place": "Gurugram",
+      "stack": ["Python", "Flask", "Kafka", "AWS SQS"],
+      "highlights": [
+        "Shipped a LangGraph multi-agent diagnostic tool that automates log traversal and root-cause analysis for support teams, cutting debug time from ~60 minutes to ~15.",
+        "Instrumented the diagnostic agent with latency and retrieval-quality tracking to monitor its behaviour in production.",
+        "Built a new local-delivery order flow end-to-end: origin-destination distance and pincode logic that auto-classifies orders, extended through the driver app and redelivery workflow.",
+        "Migrated a Kafka consumer to AWS SQS to absorb 3x burst spikes, replacing a fixed-partition bottleneck that caused 30-60s peak-hour delays.",
+        "Scoped all serviceability and order-classification logic correctly per tenant across a multi-tenant platform."
+      ]
+    },
+    {
+      "company": "PlanetCast",
+      "role": "SDE",
+      "period": "Apr 2024 — Oct 2025",
+      "place": "India",
+      "stack": ["Django", "MongoDB", "Postgres", "Elasticsearch"],
+      "highlights": [
+        "Architected microservices on Django, MongoDB and Postgres, with Amazon SQS decoupling async task processing.",
+        "Retuned Elasticsearch field-boost weights and added recency/popularity scoring, cutting zero-result searches by ~18%.",
+        "Led migration of 60+ TB of media assets between object storage clusters with checkpoint-based, idempotent scripts.",
+        "Built React dashboards on top of Django REST APIs for real-time internal data views."
+      ]
+    },
+    {
+      "company": "FlixStock",
+      "role": "Associate Software Development Engineer",
+      "period": "Aug 2021 — Apr 2024",
+      "place": "Delhi",
+      "stack": ["Django REST Framework", "FastAPI", "AWS", "OpenCV"],
+      "highlights": [
+        "Deployed ML model REST APIs as Ray microservices on AWS.",
+        "Cut response times by 50% with async functions and multithreading on high-traffic services.",
+        "Reduced API test time by 60% by building a proper unit test suite.",
+        "Built OpenCV automation for image processing across millions of assets, and the data pipelines feeding them.",
+        "Designed an agentic lead-generation pipeline: Apollo.io ingestion, OpenAI-personalised outreach, automated follow-up tracking."
+      ]
+    }
+  ],
+
+  "featuredProjects": [
+    {
+      "title": "OWASP BLT",
+      "role": "GSoC mentor & contributor",
+      "period": "Mar 2025 — present",
+      "blurb": "Contributing to a globally distributed open-source security project. Built a scalable email-notification service for scheduled, timezone-aware reminders, and global request throttling in Django using a sliding-window algorithm over Memcached. Mentoring junior contributors on Django and async patterns.",
+      "stack": ["Django", "Memcached", "Python"],
+      "links": [{ "label": "Fork", "href": "https://github.com/rahulnegi20/BLT" }]
+    },
+    {
+      "title": "RAG pipeline",
+      "blurb": "Document retrieval system using LangChain and Gemini embeddings, with persistent vector storage on pgvector and Postgres.",
+      "stack": ["LangChain", "pgvector", "Postgres"],
+      "links": []
+    },
+    {
+      "title": "Chrome extensions",
+      "blurb": "Water Kitty, a hydration-reminder extension using background service workers, the Chrome Alarms API and chrome.storage for state that persists across sessions. Published to the Chrome Web Store alongside LeetCode Easy, a content-script extension that rewrites LeetCode's problem tags in place.",
+      "stack": ["Chrome APIs", "JavaScript"],
+      "links": [
+        { "label": "Source", "href": "https://github.com/rahulnegi20/kitty-remind-me" }
+      ]
+    },
+    {
+      "title": "Design patterns in Python",
+      "blurb": "Low-level design patterns worked through in Python — the kind of system-design groundwork that underpins the microservice work above.",
+      "stack": ["Python"],
+      "links": [
+        { "label": "Source", "href": "https://github.com/rahulnegi20/DesignPatternsLLD" }
+      ]
+    }
+  ],
+
+  "otherProjects": [
+    {
+      "title": "Tender App",
+      "blurb": "Drafting and PDF export for enterprise tender proposals.",
+      "imageKey": "tenderapp",
+      "links": [{ "label": "Live", "href": "https://tenderui.vercel.app/login" }]
+    },
+    {
+      "title": "Flash Type",
+      "blurb": "A one-minute typing speed and accuracy test.",
+      "imageKey": "flashtype",
+      "links": [
+        { "label": "Live", "href": "https://rahulnegi20.github.io/flash-type/" },
+        { "label": "Source", "href": "https://github.com/rahulnegi20/flash-type" }
+      ]
+    },
+    {
+      "title": "Name it",
+      "blurb": "Domain search over the Namecheap API.",
+      "imageKey": "nameit",
+      "links": [
+        { "label": "Live", "href": "https://rahulnegi20.github.io/Name-it/" },
+        { "label": "Source", "href": "https://github.com/rahulnegi20/Name-it" }
+      ]
+    },
+    {
+      "title": "T-Dict",
+      "blurb": "Dictionary lookups from the terminal.",
+      "imageKey": "tdict",
+      "links": [{ "label": "Source", "href": "https://github.com/rahulnegi20/tdict" }]
+    },
+    {
+      "title": "Karyniti",
+      "blurb": "Team task tracker built on Django admin.",
+      "imageKey": "karyniti",
+      "links": [
+        { "label": "Source", "href": "https://github.com/rahulnegi20/Karyniti/tree/master" }
+      ]
+    },
+    {
+      "title": "Advisor booking API",
+      "blurb": "REST API for scheduling advisor sessions.",
+      "imageKey": "bookadvisor",
+      "links": [
+        { "label": "Source", "href": "https://github.com/rahulnegi20/Book-Advisor" }
+      ]
+    }
+  ],
+
+  "writing": [
+    {
+      "title": "Build an agent that diagnoses production failures",
+      "date": "Dec 2026",
+      "href": "https://rahulnegi20.medium.com/build-an-agent-that-diagnoses-production-failures-93037893feea",
+      "imageKey": "productionFailures"
+    },
+    {
+      "title": "How to ace in an virtual Software Engineer Interview (sarcasm)",
+      "date": "Oct 2025",
+      "href": "https://rahulnegi20.medium.com/how-to-ace-in-an-virtual-software-engineer-interview-sarcasm-d7a53a9dbc84",
+      "imageKey": "interviewSarcasm"
+    },
+    {
+      "title": "Learning LLD: Creational Patterns #1 Singleton in Python",
+      "date": "Mar 2025",
+      "href": "https://rahulnegi20.medium.com/learning-lld-creational-patterns-1-singleton-in-python-060f3a2f045e",
+      "imageKey": "lldSingleton"
+    },
+    {
+      "title": "BCA vs BTech: My Journey, Advice, and FAQs for Aspiring Developers",
+      "date": "Jan 2025",
+      "href": "https://rahulnegi20.medium.com/bca-vs-btech-my-journey-advice-and-faqs-for-aspiring-developers-5ce2fae59d41",
+      "imageKey": "bcaBtech"
+    },
+    {
+      "title": "Building persistent Chrome Extension using Manifest V3",
+      "date": "Nov 2024",
+      "href": "https://rahulnegi20.medium.com/building-persistent-chrome-extension-using-manifest-v3-198000bf1db6",
+      "imageKey": "chromeExt"
+    },
+    {
+      "title": "Automate your SSH logins with this .bat script for your private network.",
+      "date": "Feb 2022",
+      "href": "https://rahulnegi20.medium.com/automate-your-ssh-logins-with-this-bat-script-for-your-private-network-5064507087a2",
+      "imageKey": "sshBat"
+    },
+    {
+      "title": "Build your own Terminal Dictionary tool just using Python(Beginners)",
+      "date": "May 2021",
+      "href": "https://rahulnegi20.medium.com/build-your-own-terminal-dictionary-tool-just-using-python-beginners-b355f9f50232",
+      "imageKey": "terminalDict"
+    }
+  ],
+
+  "contact": {
+    "lede": "Open to backend and AI roles. Email is the fastest way to reach me.",
+    "ctaLabel": "Say hello",
+    "colophon": "Built with React and Vite. Set in IBM Plex."
+  }
+}

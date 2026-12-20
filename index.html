@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          if (stored === "light" || stored === "dark") {
+            document.documentElement.setAttribute("data-theme", stored);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="icon" href="/portfolio/favicon.png" />
+    <title>Rahul Negi — Software developer</title>
+    <meta
+      name="description"
+      content="Rahul Negi builds model-serving APIs and the data pipelines behind them. Software developer at FlixStock, Delhi. Python, Django REST Framework, FastAPI, AWS."
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://rahulnegi20.github.io/portfolio/" />
+    <meta property="og:title" content="Rahul Negi — Software developer" />
+    <meta
+      property="og:description"
+      content="I build the backends that put machine-learning models in front of real users."
+    />
+    <meta
+      property="og:image"
+      content="https://raw.githubusercontent.com/rahulnegi20/portfolio/master/Images/card.png"
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Rahul Negi — Software developer" />
+    <meta
+      name="twitter:description"
+      content="I build the backends that put machine-learning models in front of real users."
+    />
+    <meta
+      name="twitter:image"
+      content="https://raw.githubusercontent.com/rahulnegi20/portfolio/master/Images/card.png"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
